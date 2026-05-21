@@ -1,0 +1,52 @@
+<svg width="960" height="1200" viewBox="0 0 960 1200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="960" height="1200" rx="48" fill="#08111E"/>
+  <rect width="960" height="1200" rx="48" fill="url(#bg)"/>
+  <circle cx="222" cy="190" r="176" fill="url(#purpleGlow)"/>
+  <circle cx="724" cy="236" r="176" fill="url(#blueGlow)"/>
+  <path d="M480 268C388 268 308 348 308 442V663C308 757 388 837 480 837C572 837 652 757 652 663V442C652 348 572 268 480 268Z" fill="url(#silverBody)"/>
+  <path d="M399 328H561L591 408H369L399 328Z" fill="#EEF4FC"/>
+  <path d="M480 428L548 505L507 706H453L412 505L480 428Z" fill="url(#centerBeam)"/>
+  <path d="M347 419C387 462 431 491 480 505V642C409 623 352 581 309 516L347 419Z" fill="url(#leftRed)"/>
+  <path d="M613 419C573 462 529 491 480 505V642C551 623 608 581 651 516L613 419Z" fill="url(#rightBlue)"/>
+  <path d="M128 897H832" stroke="url(#line)" stroke-width="2" stroke-opacity="0.45"/>
+  <text x="128" y="120" fill="#A88BFF" font-family="Arial, sans-serif" font-size="46" font-weight="700" letter-spacing="6">MULTI-TYPE TRANSITION</text>
+  <text x="128" y="972" fill="#F5FAFF" font-family="Arial, sans-serif" font-size="74" font-weight="800">SILVER / RED / BLUE</text>
+  <text x="128" y="1044" fill="#D0D9E8" font-family="Arial, sans-serif" font-size="28" font-weight="500">balanced tri-color identity, sleek transformation logic, iconic chest energy focus</text>
+  <defs>
+    <linearGradient id="bg" x1="61" y1="24" x2="855" y2="1150" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#21173A"/>
+      <stop offset="0.4" stop-color="#0B1324"/>
+      <stop offset="1" stop-color="#060A14"/>
+    </linearGradient>
+    <radialGradient id="purpleGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(222 190) rotate(90) scale(176)">
+      <stop stop-color="#8B69FF" stop-opacity="0.82"/>
+      <stop offset="1" stop-color="#8B69FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="blueGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(724 236) rotate(90) scale(176)">
+      <stop stop-color="#2F6BFF" stop-opacity="0.84"/>
+      <stop offset="1" stop-color="#2F6BFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="silverBody" x1="326" y1="289" x2="655" y2="812" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F2F8FF"/>
+      <stop offset="0.42" stop-color="#CBD7E7"/>
+      <stop offset="1" stop-color="#7D889D"/>
+    </linearGradient>
+    <linearGradient id="centerBeam" x1="480" y1="428" x2="480" y2="706" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#EFF7FF"/>
+      <stop offset="1" stop-color="#94ABCD"/>
+    </linearGradient>
+    <linearGradient id="leftRed" x1="395" y1="419" x2="395" y2="642" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF6A64"/>
+      <stop offset="1" stop-color="#8F2424"/>
+    </linearGradient>
+    <linearGradient id="rightBlue" x1="565.5" y1="419" x2="565.5" y2="642" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#58C1FF"/>
+      <stop offset="1" stop-color="#1A3D9E"/>
+    </linearGradient>
+    <linearGradient id="line" x1="128" y1="897.5" x2="832" y2="897.5" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#A88BFF" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#A88BFF"/>
+      <stop offset="1" stop-color="#2F6BFF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+</svg>

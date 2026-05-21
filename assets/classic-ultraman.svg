@@ -1,0 +1,44 @@
+<svg width="960" height="1200" viewBox="0 0 960 1200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="960" height="1200" rx="48" fill="#07101D"/>
+  <rect width="960" height="1200" rx="48" fill="url(#bg)"/>
+  <circle cx="739" cy="165" r="194" fill="url(#glowA)" fill-opacity="0.9"/>
+  <circle cx="230" cy="1105" r="252" fill="url(#glowB)" fill-opacity="0.45"/>
+  <path d="M107 187H853" stroke="url(#line)" stroke-width="2" stroke-opacity="0.45"/>
+  <path d="M480 287C385 287 307 367 307 464V638C307 733 385 811 480 811C575 811 653 733 653 638V464C653 367 575 287 480 287Z" fill="url(#body)"/>
+  <path d="M441 282H519L551 363H409L441 282Z" fill="#E8EEF7"/>
+  <path d="M418 516L480 451L542 516L516 649H444L418 516Z" fill="url(#core)"/>
+  <rect x="365" y="830" width="230" height="30" rx="15" fill="#F24A48"/>
+  <rect x="112" y="900" width="736" height="1" fill="url(#line)"/>
+  <text x="112" y="116" fill="#6FE7FF" font-family="Arial, sans-serif" font-size="46" font-weight="700" letter-spacing="6">CLASSIC HERO SIGNAL</text>
+  <text x="112" y="972" fill="#F5FAFF" font-family="Arial, sans-serif" font-size="78" font-weight="800">SILVER / RED</text>
+  <text x="112" y="1044" fill="#C5D5E8" font-family="Arial, sans-serif" font-size="28" font-weight="500">cool alloy shell, bright heroic chest, restrained warning accent</text>
+  <defs>
+    <linearGradient id="bg" x1="87" y1="24" x2="826" y2="1167" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1A2741"/>
+      <stop offset="0.42" stop-color="#0A1324"/>
+      <stop offset="1" stop-color="#040812"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(739 165) rotate(90) scale(194)">
+      <stop stop-color="#2F6BFF"/>
+      <stop offset="1" stop-color="#2F6BFF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(230 1105) rotate(90) scale(252)">
+      <stop stop-color="#F24A48"/>
+      <stop offset="1" stop-color="#F24A48" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="body" x1="321" y1="307" x2="652" y2="780" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F2F7FF"/>
+      <stop offset="0.45" stop-color="#C8D4E4"/>
+      <stop offset="1" stop-color="#7A879D"/>
+    </linearGradient>
+    <linearGradient id="core" x1="480" y1="451" x2="480" y2="649" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF7D71"/>
+      <stop offset="1" stop-color="#941F1D"/>
+    </linearGradient>
+    <linearGradient id="line" x1="107" y1="187.5" x2="853" y2="187.5" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6FE7FF" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#6FE7FF"/>
+      <stop offset="1" stop-color="#6FE7FF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+</svg>

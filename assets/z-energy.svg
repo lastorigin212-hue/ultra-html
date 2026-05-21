@@ -1,0 +1,60 @@
+<svg width="960" height="1200" viewBox="0 0 960 1200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="960" height="1200" rx="48" fill="#050C17"/>
+  <rect width="960" height="1200" rx="48" fill="url(#bg)"/>
+  <path d="M80 1020L880 150" stroke="url(#beamA)" stroke-width="22" stroke-linecap="round" stroke-opacity="0.9"/>
+  <path d="M106 1128L906 258" stroke="url(#beamB)" stroke-width="10" stroke-linecap="round" stroke-opacity="0.8"/>
+  <circle cx="768" cy="210" r="182" fill="url(#blueGlow)"/>
+  <path d="M480 245C393 245 317 321 317 409V696C317 784 393 860 480 860C567 860 643 784 643 696V409C643 321 567 245 480 245Z" fill="url(#body)"/>
+  <path d="M421 285H539L567 364H393L421 285Z" fill="#EEF7FF"/>
+  <path d="M437 459L480 392L523 459L500 685H460L437 459Z" fill="url(#center)"/>
+  <path d="M350 405L422 486L392 677H340L304 531L350 405Z" fill="url(#leftBlue)"/>
+  <path d="M610 405L538 486L568 677H620L656 531L610 405Z" fill="url(#rightSilver)"/>
+  <rect x="338" y="875" width="284" height="30" rx="15" fill="#6FE7FF"/>
+  <path d="M128 902H832" stroke="url(#line)" stroke-width="2" stroke-opacity="0.5"/>
+  <text x="128" y="120" fill="#6FE7FF" font-family="Arial, sans-serif" font-size="46" font-weight="700" letter-spacing="6">NEW-GEN ENERGY ARMOR</text>
+  <text x="128" y="972" fill="#F6FAFF" font-family="Arial, sans-serif" font-size="78" font-weight="800">SILVER / BLUE</text>
+  <text x="128" y="1044" fill="#D6E2F2" font-family="Arial, sans-serif" font-size="28" font-weight="500">deep-space contrast, luminous chest core, cold heroic speed and precision</text>
+  <defs>
+    <linearGradient id="bg" x1="960" y1="0" x2="68" y2="1120" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#163767"/>
+      <stop offset="0.34" stop-color="#0B1730"/>
+      <stop offset="1" stop-color="#040A14"/>
+    </linearGradient>
+    <linearGradient id="beamA" x1="80" y1="1020" x2="880" y2="150" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2F6BFF" stop-opacity="0"/>
+      <stop offset="0.35" stop-color="#2F6BFF"/>
+      <stop offset="1" stop-color="#6FE7FF"/>
+    </linearGradient>
+    <linearGradient id="beamB" x1="106" y1="1128" x2="906" y2="258" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6FE7FF" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#6FE7FF"/>
+      <stop offset="1" stop-color="#C9D4E3"/>
+    </linearGradient>
+    <radialGradient id="blueGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(768 210) rotate(90) scale(182)">
+      <stop stop-color="#2F6BFF" stop-opacity="0.88"/>
+      <stop offset="1" stop-color="#2F6BFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="body" x1="333" y1="263" x2="643" y2="840" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F6FBFF"/>
+      <stop offset="0.46" stop-color="#C9D4E3"/>
+      <stop offset="1" stop-color="#7F8BA0"/>
+    </linearGradient>
+    <linearGradient id="center" x1="480" y1="392" x2="480" y2="685" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#A7F4FF"/>
+      <stop offset="1" stop-color="#297CFF"/>
+    </linearGradient>
+    <linearGradient id="leftBlue" x1="363" y1="405" x2="363" y2="677" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6FE7FF"/>
+      <stop offset="1" stop-color="#2557D5"/>
+    </linearGradient>
+    <linearGradient id="rightSilver" x1="597" y1="405" x2="597" y2="677" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#DEE7F2"/>
+      <stop offset="1" stop-color="#8A9AB5"/>
+    </linearGradient>
+    <linearGradient id="line" x1="128" y1="902.5" x2="832" y2="902.5" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6FE7FF" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#6FE7FF"/>
+      <stop offset="1" stop-color="#6FE7FF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+</svg>
